@@ -227,7 +227,7 @@
 	<File name="Data/ModCache.lua" part="program" sha1="5064d55245336325e4d7051215bc324952342513" />
 	<File name="Data/ModFlask.lua" part="program" sha1="efac90467f1c05bb04084bba61ebfd2aa1a3d477" />
 	<File name="Data/ModFoulborn.lua" part="program" sha1="b8d1c9bdfc6d927f7153c29698eef7bf67647f79" />
-	<File name="Data/ModFoulbornMap.lua" part="program" sha1="7100af8abaf7042c1bef53acef2fcdf6293d7c6b" />
+	<File name="Data/ModFoulbornMap.lua" part="program" sha1="9b67537e45b437a8bc1cd9df2671771e39228f52" />
 	<File name="Data/ModGraft.lua" part="program" sha1="b0ff54928cc9655cc3bd37ecaf01362b0bf912a6" />
 	<File name="Data/ModItem.lua" part="program" sha1="26c9e2c8171ef7be1dafab64a525fb410cbedb0f" />
 	<File name="Data/ModJewel.lua" part="program" sha1="ceb0d0e1259d0aa75137cde55d5ee304f1133331" />
